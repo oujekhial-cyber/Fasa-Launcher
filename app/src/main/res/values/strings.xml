@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Fasa Launcher</string>
+    <string name="a11y_description">Only used for the optional "double tap to lock screen" gesture of Fasa Launcher. It does not read or collect any screen content. / فقط برای ژست اختیاری «دوبار لمس برای قفل صفحه» استفاده می‌شود و هیچ محتوایی را نمی‌خواند.</string>
+</resources>

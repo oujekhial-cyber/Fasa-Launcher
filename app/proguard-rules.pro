@@ -1,0 +1,7 @@
+-keepattributes *Annotation*, InnerClasses
+-dontnote kotlinx.serialization.AnnotationsKt
+-keepclassmembers class kotlinx.serialization.json.** { *** Companion; }
+-keepclasseswithmembers class kotlinx.serialization.json.** { kotlinx.serialization.KSerializer serializer(...); }
+-keep,includedescriptorclasses class com.fasa.launcher.**$$serializer { *; }
+-keepclassmembers class com.fasa.launcher.** { *** Companion; }
+-keepclasseswithmembers class com.fasa.launcher.** { kotlinx.serialization.KSerializer serializer(...); }
